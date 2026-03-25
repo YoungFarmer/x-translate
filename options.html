@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Translate 设置</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="xtranslate-options-body">
+    <main class="xtranslate-panel">
+      <h1 class="xtranslate-title">X Translate 设置</h1>
+      <p class="xtranslate-subtitle">
+        配置一个 OpenAI 兼容接口。插件只会在你点击帖子段落下方“翻译”按钮时发起请求。
+      </p>
+
+      <form id="settings-form" class="xtranslate-form">
+        <label class="xtranslate-field">
+          <span class="xtranslate-label">API Key</span>
+          <input id="apiKey" class="xtranslate-input" type="password" autocomplete="off" />
+        </label>
+
+        <label class="xtranslate-field">
+          <span class="xtranslate-label">Base URL</span>
+          <input id="baseUrl" class="xtranslate-input" type="url" placeholder="https://api.openai.com" />
+        </label>
+
+        <label class="xtranslate-field">
+          <span class="xtranslate-label">API Path（可选）</span>
+          <input
+            id="apiPath"
+            class="xtranslate-input"
+            type="text"
+            placeholder="/v1/chat/completions"
+          />
+        </label>
+
+        <label class="xtranslate-field">
+          <span class="xtranslate-label">Model</span>
+          <input id="model" class="xtranslate-input" type="text" placeholder="gpt-4.1-mini" />
+        </label>
+
+        <label class="xtranslate-field">
+          <span class="xtranslate-label">Extra Headers JSON（可选）</span>
+          <textarea
+            id="extraHeaders"
+            class="xtranslate-textarea"
+            placeholder="{&#10;  &quot;HTTP-Referer&quot;: &quot;https://x.com&quot;,&#10;  &quot;X-Title&quot;: &quot;X Translate&quot;&#10;}"
+          ></textarea>
+        </label>
+
+        <label class="xtranslate-field">
+          <span class="xtranslate-label">System Prompt</span>
+          <textarea id="systemPrompt" class="xtranslate-textarea"></textarea>
+        </label>
+
+        <div class="xtranslate-actions">
+          <button type="submit" class="xtranslate-save-button">保存设置</button>
+          <button type="button" id="testButton" class="xtranslate-test-button">测试连接</button>
+          <button type="button" id="presetOpenAI" class="xtranslate-test-button">填入 OpenAI 示例</button>
+          <button type="button" id="presetClaude" class="xtranslate-test-button">填入 Claude 示例</button>
+          <button type="button" id="presetOpenRouter" class="xtranslate-test-button">填入 OpenRouter 示例</button>
+          <button type="button" id="presetDeepSeek" class="xtranslate-test-button">填入 DeepSeek 示例</button>
+          <button type="button" id="presetGroq" class="xtranslate-test-button">填入 Groq 示例</button>
+          <button type="button" id="presetTogether" class="xtranslate-test-button">填入 Together 示例</button>
+          <button type="button" id="presetBailian" class="xtranslate-test-button">填入百炼示例</button>
+          <button type="button" id="presetCodingPlan" class="xtranslate-test-button">填入 Coding Plan 示例</button>
+          <button type="button" id="presetSiliconFlow" class="xtranslate-test-button">填入 SiliconFlow 示例</button>
+          <button type="button" id="presetMoonshot" class="xtranslate-test-button">填入 Moonshot 示例</button>
+          <button type="button" id="presetOllama" class="xtranslate-test-button">填入 Ollama 示例</button>
+          <button type="button" id="presetLmStudio" class="xtranslate-test-button">填入 LM Studio 示例</button>
+        </div>
+
+        <div id="status" class="xtranslate-status"></div>
+      </form>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

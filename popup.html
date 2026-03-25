@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Translate</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="xtranslate-popup-body">
+    <main class="xtranslate-panel">
+      <h1 class="xtranslate-title">X Translate</h1>
+      <p class="xtranslate-subtitle">
+        打开 X 帖子页面后，点击英文段落下方的“翻译”按钮即可请求中文译文。
+      </p>
+
+      <div class="xtranslate-actions">
+        <button id="openOptions" class="xtranslate-save-button" type="button">打开设置页</button>
+      </div>
+
+      <ul class="xtranslate-list">
+        <li>只会在手动点击时调用 API。</li>
+        <li>相同段落会优先读取本地缓存。</li>
+        <li>建议只给自己使用，不要直接分发带私钥的版本。</li>
+      </ul>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
